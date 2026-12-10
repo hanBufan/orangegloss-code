@@ -312,8 +312,8 @@ For Amis and Tsou no text of the NTU Corpus of Formosan Languages (the source of
 @inproceedings{han-2027-hsiaosuan,
   title     = {Team Hsiaosuan at the Field Matters 2027 Shared Task: {OrangeGloss}, Fine-Tuning {ByT5} and {Qwen} on Synthetic Glosses},
   author    = {Han, Bufan},
-  booktitle = {TODO: proceedings of the Field Matters 2027 workshop},
+  booktitle = {Proceedings of the Field Matters Workshop at EACL 2027},
   year      = {2027},
-  note      = {TODO: pages, publisher, URL}
+  note      = {To appear}
 }
 ```
