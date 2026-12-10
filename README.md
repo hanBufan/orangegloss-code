@@ -1,7 +1,7 @@
 # Glossing system of Team Hsiaosuan (Field Matters 2027 shared task)
 
 This is the code behind our entry to the Field Matters 2027 Shared Task on Automatic Interlinear Glossing, described in
-"Team Hsiaosuan at the Field Matters 2027 Shared Task: Fine-Tuning ByT5 and Qwen on Synthetic Glosses". Claude, run through
+"Team Hsiaosuan at the Field Matters 2027 Shared Task: OrangeGloss, Fine-Tuning ByT5 and Qwen on Synthetic Glosses". Claude, run through
 the Claude Code CLI, glosses public unglossed text in each language (the silver corpus). Open-weight students are then trained
 on the shared-task gold plus that silver: ByT5-large and ByT5-XL models, an LLM glosser (Qwen3.5-9B with LoRA and retrieved
 examples), and two fusion models in which Qwen reads the byte states of a frozen ByT5 encoder through gated cross-attention.
@@ -310,7 +310,7 @@ For Amis and Tsou no text of the NTU Corpus of Formosan Languages (the source of
 
 ```bibtex
 @inproceedings{han-2027-hsiaosuan,
-  title     = {Team Hsiaosuan at the Field Matters 2027 Shared Task: Fine-Tuning {ByT5} and {Qwen} on Synthetic Glosses},
+  title     = {Team Hsiaosuan at the Field Matters 2027 Shared Task: {OrangeGloss}, Fine-Tuning {ByT5} and {Qwen} on Synthetic Glosses},
   author    = {Han, Bufan},
   booktitle = {TODO: proceedings of the Field Matters 2027 workshop},
   year      = {2027},
