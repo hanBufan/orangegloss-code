@@ -11,7 +11,7 @@ single ByT5-large model.
 The repository holds code only. Data and model weights are released separately:
 
 - Silver dataset: https://huggingface.co/datasets/hsiaosuan/orangegloss-corpora (machine-annotated, 54,063 sentences, 9 languages)
-- Model weights: TODO: Hugging Face link
+- Model weights: https://huggingface.co/hsiaosuan/orangegloss-models (public after the shared task closes)
 
 ## Results
 
