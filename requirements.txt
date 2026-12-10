@@ -1,0 +1,22 @@
+# Data building, silver annotation, voting, scoring (CPU)
+pandas
+pyarrow
+numpy
+scipy
+regex
+rapidfuzz
+rank_bm25
+duckdb
+datasets
+glossing          # official MER; version 1.0.9 was used for all scores
+klpt              # Mukri Kurdish transliteration only; install with --no-deps
+Pillow            # page rendering for the Mann OCR step only
+
+# Training and inference (GPU)
+torch
+transformers      # recent enough for Qwen3.5 (Qwen/Qwen3.5-9B)
+peft
+safetensors
+
+# Not on PyPI: the Claude Code CLI (`claude`), which runs the teacher, and poppler-utils / tesseract
+# for the PDF and OCR steps of the Gitksan and dictionary sources.

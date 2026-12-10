@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data, runs and model outputs (released separately, never in this repo)
+data/
+hf_data/
+ST2027/
+training/
+build/
+runs/
+cache/
+out/
+submission/out/
+checkpoints/
+*.parquet
+*.jsonl
+*.csv
+*.zip
+*.f16
+*.safetensors
+*.bin
+*.pt
+
+# Secrets
+.env
+.env*
+kaggle.json
+*.key
+
+# OS
+.DS_Store
